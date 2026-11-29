@@ -2,6 +2,8 @@
 
 Planning, issue tracking and the supervised GitHub-to-Hermes workflow for LandmarkSignal.
 
+[Current portfolio direction and decisions](docs/portfolio/current-direction.md)
+
 ## Current checkpoint — October 7, 2026
 
 PRs #28 and #29 are merged. The manual GitHub queue import, native worker Review and explicit GitHub evidence return are installed on Lee's Windows laptop. Issue #30 exercised a real default-profile worker: it stayed in Review during corrections, Lee accepted it through Complete, and its artifact evidence returned to GitHub. Issue #30 is closed; Issue #9 remains open in Human Review with two outstanding criteria.
